@@ -20,6 +20,6 @@ PySilInstaller is a batch script of auto silent install latest python from winge
 
 PySilInstaller needs **Windows 10+ & Winget**.
 
-1. Download `PySilInstaller-<version>.xxx` from [Releases](https://github.com/weiwei-hacking/PySilInstaller/releases/latest).
+1. Download `PySilInstaller-<version>.bat` from [Releases](https://github.com/weiwei-hacking/PySilInstaller/releases/latest).
 2. And Run it.
 3. Done.
